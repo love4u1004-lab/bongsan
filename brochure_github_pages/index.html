@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>봉산동 리플릿</title>
+  <meta property="og:title" content="봉산동 리플릿">
+  <meta property="og:description" content="터치하면 실제 리플릿처럼 펼쳐집니다.">
+  <meta property="og:image" content="front.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="viewer">
+    <div id="brochure" class="brochure closed">
+      <div class="panel left">
+        <div class="face front" style="background-position:0 0;"></div>
+        <div class="face back" style="background-position:-600px 0;"></div>
+      </div>
+      <div class="panel center">
+        <div class="face front" style="background-position:-300px 0;"></div>
+        <div class="face back" style="background-position:-300px 0;"></div>
+      </div>
+      <div class="panel right">
+        <div class="face front" style="background-position:-600px 0;"></div>
+        <div class="face back" style="background-position:0 0;"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hint">화면을 터치하면 펼쳐집니다 · 좌우로 스와이프하면 앞/뒤를 볼 수 있습니다</div>
+
+  <div class="controls">
+    <button id="toggleBtn">펼치기</button>
+    <button id="flipBtn">앞/뒤 보기</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
